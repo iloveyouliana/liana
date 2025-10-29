@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy 3rd Monthsary, My Love!</title>
+<style>
+    body {
+        background: pink;
+        font-family: "Poppins", sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        color: #ff1e8a;
+        margin-top: 50px;
+    }
+    .button {
+        background-color: #ff4fa3;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 50px;
+        color: white;
+        font-size: 20px;
+        margin: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .button:hover {
+        background-color: #ff8cc7;
+    }
+    #message {
+        display: none;
+        font-size: 28px;
+        color: #C40071;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<h1>Happy 3rd Monthsary, My Love 💗</h1>
+<p>Click the button babyyyy 😘👇</p>
+
+<button class="button" onclick="showMessage()">Click Me 💞</button>
+
+<p id="message">Happy 3rd Monthsary, Liana! I love you so much forever 🥺💗</p>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").style.display = "block";
+        confetti();
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+</body>
+</html>
